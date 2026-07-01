@@ -1,12 +1,11 @@
 # Name: Proxies
-# Total: 312
+# Total: 311
 payload:
   - DOMAIN,anygo.itoolab.net
   - DOMAIN,d1q6f0aelx0por.cloudfront.net
   - DOMAIN,d2wy8f7a9ursnm.cloudfront.net
   - DOMAIN,d36jcksde1wxzq.cloudfront.net
   - DOMAIN,download.itoolab.com
-  - DOMAIN,ip-api.com
   - DOMAIN,styles.redditmedia.com
   - DOMAIN-SUFFIX,1password.com
   - DOMAIN-SUFFIX,4sqi.net

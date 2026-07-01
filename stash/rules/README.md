@@ -39,12 +39,12 @@
 - `meta.yaml` - Meta 服务规则（Facebook / Instagram / WhatsApp / Oculus / Threads 等，583 条）
 
 ### 🔧 功能性
-- `ipcheck.yaml` - IP 检测站点规则（5 条）
+- `ipcheck.yaml` - IP 检测站点规则（6 条）
 - `reject.yaml` - 广告/系统更新拦截规则（10 条）
 
 ### 🌐 兜底流量
 - `direct.yaml` - 国内直连规则（4549 条）
-- `proxies.yaml` - 代理转发规则（312 条）
+- `proxies.yaml` - 代理转发规则（311 条）
 
 ### 📝 个人定制
 - `custome.yaml` - 个人定制规则收集处（空模板）。不通过 `RULE-SET` 远程引用，以内联 `custom` 形式直接写入 Stash 主配置。按目标策略组分段填写。

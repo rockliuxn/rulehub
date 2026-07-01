@@ -1,6 +1,7 @@
 # Name: IPCheck
-# Total: 5
+# Total: 6
 payload:
+  - DOMAIN,ip-api.com
   - DOMAIN-SUFFIX,ipinfo.io
   - DOMAIN-SUFFIX,ipleak.net
   - DOMAIN-SUFFIX,ippure.com
