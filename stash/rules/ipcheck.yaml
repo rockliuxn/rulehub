@@ -1,0 +1,8 @@
+# Name: IPCheck
+# Total: 5
+payload:
+  - DOMAIN-SUFFIX,ipinfo.io
+  - DOMAIN-SUFFIX,ipleak.net
+  - DOMAIN-SUFFIX,ippure.com
+  - DOMAIN-SUFFIX,itdog.cn
+  - DOMAIN-SUFFIX,ping0.cc

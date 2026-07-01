@@ -1,0 +1,11 @@
+# Custome
+# 说明: 个人定制规则收集处。这些规则不通过 RULE-SET 引用，
+#       而是以内联 custom 形式直接写入 Stash 主配置的 rules。
+#       按目标策略组分段填写，仅作收集参考。
+# Total: 0
+payload:
+  # → 🎯Direct
+  # 示例: - DOMAIN-SUFFIX,example.com
+
+  # → Proxies
+  # 示例: - DOMAIN-SUFFIX,example.com
