@@ -32,11 +32,11 @@
 - `paypal.yaml` - PayPal 支付服务规则（247 条）
 
 ### 🏢 科技公司
-- `google.yaml` - Google 服务规则（400 条）
+- `google.yaml` - Google 服务规则（401 条）
 - `microsoft.yaml` - Microsoft 服务规则（81 条）
 - `apple.yaml` - Apple 服务规则（29 条）
 - `github.yaml` - GitHub 服务规则（11 条）
-- `meta.yaml` - Meta 服务规则（Facebook / Instagram / WhatsApp / Oculus / Threads 等，584 条）
+- `meta.yaml` - Meta 服务规则（Facebook / Instagram / WhatsApp / Oculus / Threads 等，583 条）
 
 ### 🔧 功能性
 - `ipcheck.yaml` - IP 检测站点规则（5 条）
