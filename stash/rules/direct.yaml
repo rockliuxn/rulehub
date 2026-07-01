@@ -1,5 +1,5 @@
 # Name: Direct
-# Total: 4553
+# Total: 4549
 payload:
   - PROCESS-NAME,Weixin.exe
   - DOMAIN,analytics.strava.com
@@ -48,11 +48,8 @@ payload:
   - DOMAIN,steam.eca.qtlglb.com
   - DOMAIN,steam.naeu.qtlglb.com
   - DOMAIN,steam.ru.qtlglb.com
-  - DOMAIN,steamcommunity-a.akamaihd.net
   - DOMAIN,steampipe-kr.akamaized.net
   - DOMAIN,steampipe-partner.akamaized.net
-  - DOMAIN,steampipe.akamaized.net
-  - DOMAIN,steamusercontent-a.akamaihd.net
   - DOMAIN,uplaypc-s-ubisoft.cdn.ubionline.com.cn
   - DOMAIN,us.cdn.blizzard.com
   - DOMAIN,vweixinf.tc.qq.com
@@ -1901,7 +1898,6 @@ payload:
   - DOMAIN-SUFFIX,iot-tencent.com
   - DOMAIN-SUFFIX,ip-cdn.com
   - DOMAIN-SUFFIX,ip.la
-  - DOMAIN-SUFFIX,ip138.com
   - DOMAIN-SUFFIX,ip6-localhost
   - DOMAIN-SUFFIX,ip6-loopback
   - DOMAIN-SUFFIX,ipanda.com

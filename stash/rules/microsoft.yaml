@@ -1,5 +1,5 @@
 # Name: Microsoft
-# Total: 79
+# Total: 81
 payload:
   - DOMAIN-SUFFIX,aadrm.com
   - DOMAIN-SUFFIX,acompli.com
@@ -13,6 +13,7 @@ payload:
   - DOMAIN-SUFFIX,azureedge.net
   - DOMAIN-SUFFIX,azureiotcentral.com
   - DOMAIN-SUFFIX,azurerms.com
+  - DOMAIN-SUFFIX,azurewebsites.net
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,bing.net
   - DOMAIN-SUFFIX,bingapis.com
@@ -80,3 +81,4 @@ payload:
   - DOMAIN-SUFFIX,yammerusercontent.com
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,microsoft
+  - DOMAIN-KEYWORD,onedrive

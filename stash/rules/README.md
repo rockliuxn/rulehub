@@ -5,7 +5,7 @@
 ## 📋 可用规则集合
 
 ### 🎮 游戏平台
-- `steam.yaml` - Steam 游戏平台规则（54 条）
+- `steam.yaml` - Steam 游戏平台规则（58 条）
 - `epic.yaml` - Epic Games 游戏平台规则（15 条）
 - `xbox.yaml` - Xbox 游戏平台规则（42 条）
 - `playstation.yaml` - PlayStation 游戏平台规则（4 条）
@@ -21,10 +21,10 @@
 - `tiktok.yaml` - TikTok 规则（28 条）
 
 ### 🤖 AI 服务
-- `ai.yaml` - AI 服务规则，包含 OpenAI、Claude、Gemini、Grok 等（63 条）
+- `ai.yaml` - AI 服务规则，包含 OpenAI、Claude、Gemini、Grok 等（64 条）
 
 ### 💬 通讯 / 社交
-- `telegram.yaml` - Telegram 规则（13 条）
+- `telegram.yaml` - Telegram 规则（14 条）
 - `linkedin.yaml` - LinkedIn 职场社交规则（12 条）
 
 ### 💰 金融 / 加密货币
@@ -32,11 +32,11 @@
 - `paypal.yaml` - PayPal 支付服务规则（247 条）
 
 ### 🏢 科技公司
-- `google.yaml` - Google 服务规则（399 条）
-- `microsoft.yaml` - Microsoft 服务规则（79 条）
+- `google.yaml` - Google 服务规则（400 条）
+- `microsoft.yaml` - Microsoft 服务规则（81 条）
 - `apple.yaml` - Apple 服务规则（29 条）
 - `github.yaml` - GitHub 服务规则（11 条）
-- `facebook.yaml` - Facebook 服务规则（含 Instagram/WhatsApp，579 条）
+- `meta.yaml` - Meta 服务规则（Facebook / Instagram / WhatsApp / Oculus / Threads 等，584 条）
 
 ### 🔧 功能性
 - `ipcheck.yaml` - IP 检测站点规则（5 条）
@@ -44,7 +44,7 @@
 
 ### 🌐 兜底流量
 - `direct.yaml` - 国内直连规则（4549 条）
-- `proxies.yaml` - 代理转发规则（984 条）
+- `proxies.yaml` - 代理转发规则（312 条）
 
 ### 📝 个人定制
 - `custome.yaml` - 个人定制规则收集处（空模板）。不通过 `RULE-SET` 远程引用，以内联 `custom` 形式直接写入 Stash 主配置。按目标策略组分段填写。

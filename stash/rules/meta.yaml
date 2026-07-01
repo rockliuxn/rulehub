@@ -1,46 +1,25 @@
-# Name: Facebook
-# Total: 579
+# Name: Meta
+# Total: 584
 payload:
+  # Facebook 主站及品牌（含防钓鱼/拼写错误域名）
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
-  - DOMAIN-SUFFIX,accountkit.com
   - DOMAIN-SUFFIX,acebooik.com
   - DOMAIN-SUFFIX,acebook.com
-  - DOMAIN-SUFFIX,achat-followers-instagram.com
-  - DOMAIN-SUFFIX,acheter-followers-instagram.com
-  - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
-  - DOMAIN-SUFFIX,acheterfollowersinstagram.com
-  - DOMAIN-SUFFIX,advancediddetection.com
   - DOMAIN-SUFFIX,askfacebook.net
   - DOMAIN-SUFFIX,askfacebook.org
-  - DOMAIN-SUFFIX,atdmt2.com
-  - DOMAIN-SUFFIX,atlasdmt.com
-  - DOMAIN-SUFFIX,atlasonepoint.com
-  - DOMAIN-SUFFIX,atscaleconference.com
-  - DOMAIN-SUFFIX,binoculus.com
   - DOMAIN-SUFFIX,bookstagram.com
-  - DOMAIN-SUFFIX,botorch.org
-  - DOMAIN-SUFFIX,buck.build
-  - DOMAIN-SUFFIX,buckbuild.com
   - DOMAIN-SUFFIX,buyingfacebooklikes.com
-  - DOMAIN-SUFFIX,buyoculus.com
   - DOMAIN-SUFFIX,careersatfb.com
   - DOMAIN-SUFFIX,carstagram.com
-  - DOMAIN-SUFFIX,cdninstagram.com
   - DOMAIN-SUFFIX,celebgramme.com
   - DOMAIN-SUFFIX,chickstagram.com
   - DOMAIN-SUFFIX,china-facebook.com
-  - DOMAIN-SUFFIX,click-url.com
   - DOMAIN-SUFFIX,como-hackearfacebook.com
-  - DOMAIN-SUFFIX,componentkit.org
-  - DOMAIN-SUFFIX,crowdtangle.com
   - DOMAIN-SUFFIX,dacebook.com
   - DOMAIN-SUFFIX,dlfacebook.com
   - DOMAIN-SUFFIX,dotfacebook.com
   - DOMAIN-SUFFIX,dotfacebook.net
-  - DOMAIN-SUFFIX,draftjs.org
-  - DOMAIN-SUFFIX,expresswifi.com
-  - DOMAIN-SUFFIX,f8.com
   - DOMAIN-SUFFIX,faacebok.com
   - DOMAIN-SUFFIX,faacebook.com
   - DOMAIN-SUFFIX,faasbook.com
@@ -163,7 +142,6 @@ payload:
   - DOMAIN-SUFFIX,facebookgames.com
   - DOMAIN-SUFFIX,facebookgraphsearch.com
   - DOMAIN-SUFFIX,facebookgraphsearch.info
-  - DOMAIN-SUFFIX,facebookgroups.com
   - DOMAIN-SUFFIX,facebookhome.cc
   - DOMAIN-SUFFIX,facebookhome.com
   - DOMAIN-SUFFIX,facebookhome.info
@@ -221,7 +199,6 @@ payload:
   - DOMAIN-SUFFIX,facebookswagemea.com
   - DOMAIN-SUFFIX,facebookswagstore.com
   - DOMAIN-SUFFIX,facebooksz.com
-  - DOMAIN-SUFFIX,facebookthreads.net
   - DOMAIN-SUFFIX,facebooktv.net
   - DOMAIN-SUFFIX,facebooktv.org
   - DOMAIN-SUFFIX,facebookvacation.com
@@ -271,7 +248,6 @@ payload:
   - DOMAIN-SUFFIX,facewook.com
   - DOMAIN-SUFFIX,facfacebook.com
   - DOMAIN-SUFFIX,facfebook.com
-  - DOMAIN-SUFFIX,faciometrics.com
   - DOMAIN-SUFFIX,fackebook.com
   - DOMAIN-SUFFIX,facnbook.com
   - DOMAIN-SUFFIX,facrbook.com
@@ -290,39 +266,25 @@ payload:
   - DOMAIN-SUFFIX,fasebokk.com
   - DOMAIN-SUFFIX,fasebook.com
   - DOMAIN-SUFFIX,faseboox.com
-  - DOMAIN-SUFFIX,fasttext.cc
   - DOMAIN-SUFFIX,favebook.com
   - DOMAIN-SUFFIX,faycbok.com
   - DOMAIN-SUFFIX,fb.careers
   - DOMAIN-SUFFIX,fb.com
   - DOMAIN-SUFFIX,fb.me
   - DOMAIN-SUFFIX,fbacebook.com
-  - DOMAIN-SUFFIX,fbaddins.com
   - DOMAIN-SUFFIX,fbbmarket.com
-  - DOMAIN-SUFFIX,fbboostyourbusiness.com
   - DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
   - DOMAIN-SUFFIX,fbcdn.com
   - DOMAIN-SUFFIX,fbcdn.net
-  - DOMAIN-SUFFIX,fbf8.com
   - DOMAIN-SUFFIX,fbfeedback.com
   - DOMAIN-SUFFIX,fbhome.com
-  - DOMAIN-SUFFIX,fbidb.io
   - DOMAIN-SUFFIX,fbinc.com
-  - DOMAIN-SUFFIX,fbinfer.com
   - DOMAIN-SUFFIX,fbinnovation.com
-  - DOMAIN-SUFFIX,fblitho.com
-  - DOMAIN-SUFFIX,fbmarketing.com
-  - DOMAIN-SUFFIX,fbmessenger.com
-  - DOMAIN-SUFFIX,fbredex.com
   - DOMAIN-SUFFIX,fbreg.com
-  - DOMAIN-SUFFIX,fbrell.com
   - DOMAIN-SUFFIX,fbrpms.com
   - DOMAIN-SUFFIX,fbsbx.com
   - DOMAIN-SUFFIX,fbsbx.net
   - DOMAIN-SUFFIX,fbsupport-covid.net
-  - DOMAIN-SUFFIX,fbthirdpartypixel.com
-  - DOMAIN-SUFFIX,fbthirdpartypixel.net
-  - DOMAIN-SUFFIX,fbthirdpartypixel.org
   - DOMAIN-SUFFIX,fburl.com
   - DOMAIN-SUFFIX,fbworkmail.com
   - DOMAIN-SUFFIX,fcacebook.com
@@ -349,9 +311,6 @@ payload:
   - DOMAIN-SUFFIX,ffacebook.com
   - DOMAIN-SUFFIX,fgacebook.com
   - DOMAIN-SUFFIX,ficeboock.com
-  - DOMAIN-SUFFIX,flow.dev
-  - DOMAIN-SUFFIX,flow.org
-  - DOMAIN-SUFFIX,flowtype.org
   - DOMAIN-SUFFIX,fmcebook.com
   - DOMAIN-SUFFIX,fnacebook.com
   - DOMAIN-SUFFIX,fosebook.com
@@ -359,35 +318,19 @@ payload:
   - DOMAIN-SUFFIX,fqcebook.com
   - DOMAIN-SUFFIX,fracebook.com
   - DOMAIN-SUFFIX,freeb.com
-  - DOMAIN-SUFFIX,freebasics.com
-  - DOMAIN-SUFFIX,freebasics.net
-  - DOMAIN-SUFFIX,freebs.com
   - DOMAIN-SUFFIX,freefacebook.com
   - DOMAIN-SUFFIX,freefacebook.net
   - DOMAIN-SUFFIX,freefacebookads.net
   - DOMAIN-SUFFIX,freefblikes.com
-  - DOMAIN-SUFFIX,freindfeed.com
-  - DOMAIN-SUFFIX,frescolib.org
-  - DOMAIN-SUFFIX,friendbook.info
-  - DOMAIN-SUFFIX,friendfed.com
-  - DOMAIN-SUFFIX,friendfeed-api.com
-  - DOMAIN-SUFFIX,friendfeed-media.com
-  - DOMAIN-SUFFIX,friendfeed.com
-  - DOMAIN-SUFFIX,friendfeedmedia.com
   - DOMAIN-SUFFIX,fsacebok.com
   - DOMAIN-SUFFIX,fscebook.com
   - DOMAIN-SUFFIX,fundraisingwithfacebook.com
   - DOMAIN-SUFFIX,funnyfacebook.org
-  - DOMAIN-SUFFIX,futureofbusinesssurvey.org
   - DOMAIN-SUFFIX,gacebook.com
-  - DOMAIN-SUFFIX,gameroom.com
   - DOMAIN-SUFFIX,gfacecbook.com
-  - DOMAIN-SUFFIX,groups.com
   - DOMAIN-SUFFIX,hackerfacebook.com
   - DOMAIN-SUFFIX,hackfacebook.com
   - DOMAIN-SUFFIX,hackfacebookid.com
-  - DOMAIN-SUFFIX,hacklang.org
-  - DOMAIN-SUFFIX,hhvm.com
   - DOMAIN-SUFFIX,hifacebook.info
   - DOMAIN-SUFFIX,howtohackfacebook-account.com
   - DOMAIN-SUFFIX,hsfacebook.com
@@ -395,12 +338,44 @@ payload:
   - DOMAIN-SUFFIX,httpsfacebook.com
   - DOMAIN-SUFFIX,httpwwwfacebook.com
   - DOMAIN-SUFFIX,i.org
+  - DOMAIN-SUFFIX,imstagram.com
+  - DOMAIN-SUFFIX,imtagram.com
+  - DOMAIN-SUFFIX,instgram.com
+  - DOMAIN-SUFFIX,intagram.com
+  - DOMAIN-SUFFIX,intagrm.com
+  - DOMAIN-SUFFIX,intgram.com
+  - DOMAIN-SUFFIX,kingstagram.com
+  - DOMAIN-SUFFIX,klik.me
+  - DOMAIN-SUFFIX,lnstagram-help.com
+  - DOMAIN-SUFFIX,login-account.net
+  - DOMAIN-SUFFIX,mobilefacebook.com
+  - DOMAIN-SUFFIX,moneywithfacebook.com
+  - DOMAIN-SUFFIX,myfbfans.com
+  - DOMAIN-SUFFIX,ocul.us
+  - DOMAIN-SUFFIX,online-deals.net
+  - DOMAIN-SUFFIX,opencreate.org
+  - DOMAIN-SUFFIX,reachtheworldonfacebook.com
+  - DOMAIN-SUFFIX,shopfacebook.com
+  - DOMAIN-SUFFIX,sportsfacebook.com
+  - DOMAIN-SUFFIX,supportfacebook.com
+  - DOMAIN-SUFFIX,thefacebook.com
+  - DOMAIN-SUFFIX,thefacebook.net
+  - DOMAIN-SUFFIX,viewpointsfromfacebook.com
+  - DOMAIN-SUFFIX,whyfacebook.com
+  - DOMAIN-SUFFIX,www-facebook.com
+  - DOMAIN-SUFFIX,wwwfacebok.com
+  - DOMAIN-SUFFIX,wwwfacebook.com
+  - DOMAIN-SUFFIX,wwwmfacebook.com
+  # Instagram
+  - DOMAIN-SUFFIX,achat-followers-instagram.com
+  - DOMAIN-SUFFIX,acheter-followers-instagram.com
+  - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
+  - DOMAIN-SUFFIX,acheterfollowersinstagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
   - DOMAIN-SUFFIX,ig.me
   - DOMAIN-SUFFIX,igcdn.com
   - DOMAIN-SUFFIX,igsonar.com
   - DOMAIN-SUFFIX,igtv.com
-  - DOMAIN-SUFFIX,imstagram.com
-  - DOMAIN-SUFFIX,imtagram.com
   - DOMAIN-SUFFIX,instaadder.com
   - DOMAIN-SUFFIX,instachecker.com
   - DOMAIN-SUFFIX,instafallow.com
@@ -448,34 +423,36 @@ payload:
   - DOMAIN-SUFFIX,instanttelegram.com
   - DOMAIN-SUFFIX,instaplayer.net
   - DOMAIN-SUFFIX,instastyle.tv
-  - DOMAIN-SUFFIX,instgram.com
-  - DOMAIN-SUFFIX,intagram.com
-  - DOMAIN-SUFFIX,intagrm.com
-  - DOMAIN-SUFFIX,internet.org
-  - DOMAIN-SUFFIX,intgram.com
-  - DOMAIN-SUFFIX,ip6.static.sl-reverse.com
-  - DOMAIN-SUFFIX,kingstagram.com
-  - DOMAIN-SUFFIX,klik.me
-  - DOMAIN-SUFFIX,liverail.com
-  - DOMAIN-SUFFIX,liverail.tv
-  - DOMAIN-SUFFIX,lnstagram-help.com
-  - DOMAIN-SUFFIX,login-account.net
+  - DOMAIN-SUFFIX,oninstagram.com
+  - DOMAIN-SUFFIX,online-instagram.com
+  - DOMAIN-SUFFIX,onlineinstagram.com
+  - DOMAIN-SUFFIX,theinstagramhack.com
+  - DOMAIN-SUFFIX,web-instagram.net
+  - DOMAIN-SUFFIX,wwwinstagram.com
+  - DOMAIN-KEYWORD,instagram
+  # WhatsApp
+  - DOMAIN-SUFFIX,wa.me
+  - DOMAIN-SUFFIX,whatsapp-plus.info
+  - DOMAIN-SUFFIX,whatsapp-plus.me
+  - DOMAIN-SUFFIX,whatsapp-plus.net
+  - DOMAIN-SUFFIX,whatsapp.biz
+  - DOMAIN-SUFFIX,whatsapp.cc
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.info
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,whatsapp.org
+  - DOMAIN-SUFFIX,whatsapp.tv
+  - DOMAIN-SUFFIX,whatsappbrand.com
+  - DOMAIN-KEYWORD,whatsapp
+  # Messenger
+  - DOMAIN-SUFFIX,fbmessenger.com
   - DOMAIN-SUFFIX,m.me
-  - DOMAIN-SUFFIX,makeitopen.com
-  - DOMAIN-SUFFIX,markzuckerberg.com
-  - DOMAIN-SUFFIX,mcrouter.net
-  - DOMAIN-SUFFIX,mcrouter.org
   - DOMAIN-SUFFIX,messenger.com
   - DOMAIN-SUFFIX,messengerdevelopers.com
-  - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,midentsolutions.com
-  - DOMAIN-SUFFIX,mobilefacebook.com
-  - DOMAIN-SUFFIX,moneywithfacebook.com
-  - DOMAIN-SUFFIX,myfbfans.com
-  - DOMAIN-SUFFIX,nbabot.net
-  - DOMAIN-SUFFIX,newsfeed.com
-  - DOMAIN-SUFFIX,nextstop.com
-  - DOMAIN-SUFFIX,ocul.us
+  # Meta Quest / Oculus / VR
+  - DOMAIN-SUFFIX,binoculus.com
+  - DOMAIN-SUFFIX,buyoculus.com
   - DOMAIN-SUFFIX,oculus-china.com
   - DOMAIN-SUFFIX,oculus.com
   - DOMAIN-SUFFIX,oculus2014.com
@@ -489,64 +466,105 @@ payload:
   - DOMAIN-SUFFIX,oculusforbusiness.com
   - DOMAIN-SUFFIX,oculusrift.com
   - DOMAIN-SUFFIX,oculusvr.com
-  - DOMAIN-SUFFIX,ogp.me
-  - DOMAIN-SUFFIX,oninstagram.com
-  - DOMAIN-SUFFIX,online-deals.net
-  - DOMAIN-SUFFIX,online-instagram.com
-  - DOMAIN-SUFFIX,onlineinstagram.com
-  - DOMAIN-SUFFIX,opencreate.org
-  - DOMAIN-SUFFIX,opengraphprotocol.com
-  - DOMAIN-SUFFIX,opengraphprotocol.org
-  - DOMAIN-SUFFIX,parse.com
   - DOMAIN-SUFFIX,powersunitedvr.com
+  # Meta / Threads
+  - DOMAIN-SUFFIX,facebookthreads.net
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,threads.net
+  # Workplace 企业版
+  - DOMAIN-SUFFIX,redkix.com
+  - DOMAIN-SUFFIX,workplace.com
+  - DOMAIN-SUFFIX,workplaceusecases.com
+  # 广告 / Atlas 广告技术
+  - DOMAIN-SUFFIX,atdmt2.com
+  - DOMAIN-SUFFIX,atlasdmt.com
+  - DOMAIN-SUFFIX,atlasonepoint.com
+  - DOMAIN-SUFFIX,click-url.com
+  - DOMAIN-SUFFIX,fbaddins.com
+  - DOMAIN-SUFFIX,fbboostyourbusiness.com
+  - DOMAIN-SUFFIX,fbmarketing.com
+  - DOMAIN-SUFFIX,fbthirdpartypixel.com
+  - DOMAIN-SUFFIX,fbthirdpartypixel.net
+  - DOMAIN-SUFFIX,fbthirdpartypixel.org
+  # 开源项目（React / Flow / Buck / RocksDB 等）
+  - DOMAIN-SUFFIX,atscaleconference.com
+  - DOMAIN-SUFFIX,botorch.org
+  - DOMAIN-SUFFIX,buck.build
+  - DOMAIN-SUFFIX,buckbuild.com
+  - DOMAIN-SUFFIX,componentkit.org
+  - DOMAIN-SUFFIX,draftjs.org
+  - DOMAIN-SUFFIX,f8.com
+  - DOMAIN-SUFFIX,fasttext.cc
+  - DOMAIN-SUFFIX,fbf8.com
+  - DOMAIN-SUFFIX,fbidb.io
+  - DOMAIN-SUFFIX,fbinfer.com
+  - DOMAIN-SUFFIX,fblitho.com
+  - DOMAIN-SUFFIX,fbredex.com
+  - DOMAIN-SUFFIX,fbrell.com
+  - DOMAIN-SUFFIX,flow.dev
+  - DOMAIN-SUFFIX,flow.org
+  - DOMAIN-SUFFIX,flowtype.org
+  - DOMAIN-SUFFIX,frescolib.org
+  - DOMAIN-SUFFIX,hacklang.org
+  - DOMAIN-SUFFIX,hhvm.com
+  - DOMAIN-SUFFIX,makeitopen.com
+  - DOMAIN-SUFFIX,mcrouter.net
+  - DOMAIN-SUFFIX,mcrouter.org
   - DOMAIN-SUFFIX,pyrobot.org
-  - DOMAIN-SUFFIX,reachtheworldonfacebook.com
   - DOMAIN-SUFFIX,react.com
   - DOMAIN-SUFFIX,reactjs.com
   - DOMAIN-SUFFIX,reactjs.org
   - DOMAIN-SUFFIX,recoiljs.org
-  - DOMAIN-SUFFIX,redkix.com
   - DOMAIN-SUFFIX,rocksdb.com
   - DOMAIN-SUFFIX,rocksdb.net
   - DOMAIN-SUFFIX,rocksdb.org
-  - DOMAIN-SUFFIX,shopfacebook.com
-  - DOMAIN-SUFFIX,sportsfacebook.com
-  - DOMAIN-SUFFIX,sportstream.com
-  - DOMAIN-SUFFIX,supportfacebook.com
-  - DOMAIN-SUFFIX,terragraph.com
-  - DOMAIN-SUFFIX,thefacebook.com
-  - DOMAIN-SUFFIX,thefacebook.net
-  - DOMAIN-SUFFIX,thefind.com
-  - DOMAIN-SUFFIX,theinstagramhack.com
-  - DOMAIN-SUFFIX,toplayerserver.com
-  - DOMAIN-SUFFIX,viewpointsfromfacebook.com
-  - DOMAIN-SUFFIX,wa.me
-  - DOMAIN-SUFFIX,web-instagram.net
-  - DOMAIN-SUFFIX,whatsapp-plus.info
-  - DOMAIN-SUFFIX,whatsapp-plus.me
-  - DOMAIN-SUFFIX,whatsapp-plus.net
-  - DOMAIN-SUFFIX,whatsapp.biz
-  - DOMAIN-SUFFIX,whatsapp.cc
-  - DOMAIN-SUFFIX,whatsapp.com
-  - DOMAIN-SUFFIX,whatsapp.info
-  - DOMAIN-SUFFIX,whatsapp.net
-  - DOMAIN-SUFFIX,whatsapp.org
-  - DOMAIN-SUFFIX,whatsapp.tv
-  - DOMAIN-SUFFIX,whatsappbrand.com
-  - DOMAIN-SUFFIX,whyfacebook.com
-  - DOMAIN-SUFFIX,workplace.com
-  - DOMAIN-SUFFIX,workplaceusecases.com
-  - DOMAIN-SUFFIX,worldhack.com
-  - DOMAIN-SUFFIX,www-facebook.com
-  - DOMAIN-SUFFIX,wwwfacebok.com
-  - DOMAIN-SUFFIX,wwwfacebook.com
-  - DOMAIN-SUFFIX,wwwinstagram.com
-  - DOMAIN-SUFFIX,wwwmfacebook.com
   - DOMAIN-SUFFIX,yogalayout.com
+  # 收购产品 / 历史项目（Parse / FriendFeed / Internet.org 等）
+  - DOMAIN-SUFFIX,accountkit.com
+  - DOMAIN-SUFFIX,advancediddetection.com
+  - DOMAIN-SUFFIX,crowdtangle.com
+  - DOMAIN-SUFFIX,expresswifi.com
+  - DOMAIN-SUFFIX,facebookgroups.com
+  - DOMAIN-SUFFIX,faciometrics.com
+  - DOMAIN-SUFFIX,freebasics.com
+  - DOMAIN-SUFFIX,freebasics.net
+  - DOMAIN-SUFFIX,freebs.com
+  - DOMAIN-SUFFIX,freindfeed.com
+  - DOMAIN-SUFFIX,friendbook.info
+  - DOMAIN-SUFFIX,friendfed.com
+  - DOMAIN-SUFFIX,friendfeed-api.com
+  - DOMAIN-SUFFIX,friendfeed-media.com
+  - DOMAIN-SUFFIX,friendfeed.com
+  - DOMAIN-SUFFIX,friendfeedmedia.com
+  - DOMAIN-SUFFIX,futureofbusinesssurvey.org
+  - DOMAIN-SUFFIX,gameroom.com
+  - DOMAIN-SUFFIX,groups.com
+  - DOMAIN-SUFFIX,internet.org
+  - DOMAIN-SUFFIX,ip6.static.sl-reverse.com
+  - DOMAIN-SUFFIX,liverail.com
+  - DOMAIN-SUFFIX,liverail.tv
+  - DOMAIN-SUFFIX,nbabot.net
+  - DOMAIN-SUFFIX,newsfeed.com
+  - DOMAIN-SUFFIX,nextstop.com
+  - DOMAIN-SUFFIX,ogp.me
+  - DOMAIN-SUFFIX,opengraphprotocol.com
+  - DOMAIN-SUFFIX,opengraphprotocol.org
+  - DOMAIN-SUFFIX,parse.com
+  - DOMAIN-SUFFIX,sportstream.com
+  - DOMAIN-SUFFIX,terragraph.com
+  - DOMAIN-SUFFIX,thefind.com
+  - DOMAIN-SUFFIX,toplayerserver.com
+  - DOMAIN-SUFFIX,worldhack.com
+  # Zuckerberg 个人域名
+  - DOMAIN-SUFFIX,markzuckerberg.com
   - DOMAIN-SUFFIX,zuckerberg.com
   - DOMAIN-SUFFIX,zuckerberg.net
+  # DOMAIN-KEYWORD
   - DOMAIN-KEYWORD,facebook
   - DOMAIN-KEYWORD,fbcdn
+  # IP-CIDR 段（Meta ASN: AS32934）
   - IP-CIDR,3.123.36.126/32,no-resolve
   - IP-CIDR,31.13.24.0/21,no-resolve
   - IP-CIDR,31.13.64.0/18,no-resolve
