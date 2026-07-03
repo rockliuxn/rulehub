@@ -1,42 +1,38 @@
 # Stash Icons
 
-存放 Stash 策略组与常用应用的图标资源。
+存放 Stash 策略组与常用应用的图标资源，按功能用途分类。
 
 ## 📂 目录结构
 
-扁平结构，所有图标平铺在根目录。文件名使用小写英文 + 连字符，与 `stash/rules/*.yaml` 命名对齐（如 `netflix.png` ↔ `netflix.yaml`）。
+```
+stash/icons/
+├── app/       # 社交/科技/生活/AI/加密货币应用（37 个）
+├── game/      # 游戏平台（6 个）
+├── media/     # 流媒体/音乐/视频/体育直播（42 个）
+├── tool/      # 代理功能性图标（7 个）
+└── README.md
+```
 
-## 📋 图标清单
+### 📋 分类说明
 
-### 策略组图标（26 个）
+| 目录 | 用途 | 示例 |
+|---|---|---|
+| `app/` | 社交、科技、生活类应用 | apple, google, discord, notion, copilot |
+| `game/` | 游戏平台与电竞 | steam, xbox, playstation, nintendo |
+| `media/` | 流媒体、音乐、视频、体育 | netflix, youtube, spotify, twitch |
+| `tool/` | 代理策略组功能性图标 | proxies, direct, final, reject, area |
 
-对应 `stash/sample/clash-config.yaml` 中的 proxy-groups：
+### 新增图标流程
 
-| 文件 | 策略组 | 文件 | 策略组 |
-|---|---|---|---|
-| `proxies.png` | Proxies | `direct.png` | 🎯Direct |
-| `ai.png` | AI | `final.png` | ✈️Final |
-| `apple.png` | Apple | `reject.png` | ⛔️Reject |
-| `google.png` | Google | `area.png` | 地区选择 |
-| `github.png` | Github | `crypto.png` | Crypto |
-| `microsoft.png` | Microsoft | `paypal.png` | PayPal |
-| `linkedin.png` | Linkedin | `steam.png` | Steam |
-| `telegram.png` | Telegram | `epic.png` | Epic |
-| `youtube.png` | YouTube | `xbox.png` | Xbox |
-| `netflix.png` | Netflix | `playstation.png` | PlayStation |
-| `hbo.png` | HBO | `tiktok.png` | Tiktok |
-| `disneyplus.png` | DisneyPlus | `bahamut.png` | Bahamut |
-| `bilibili.png` | Bilibili | `mytvsuper.png` | MyTVSuper |
-
-### 常用应用图标（65 个）
-
-补充的主流应用图标（流媒体/社交/工具等），供扩展配置使用。
+1. 下载到 `icons/tmp/`
+2. 按用途移入对应分类目录
+3. 删除 `tmp/`
 
 ## 🎨 图标规范
 
 - **格式**：PNG（RGBA 透明背景）
 - **尺寸**：108×108 或 144×144
-- **命名**：小写英文 + 连字符（如 `youtube-music.png`、`prime-video.png`）
+- **命名**：小写英文 + 连字符（如 `prime-video.png`、`youtube-music.png`）
 
 ## 💡 使用方法
 
@@ -44,10 +40,10 @@
 
 ```yaml
 # GitHub raw
-icon: https://raw.githubusercontent.com/<user>/rulehub/main/stash/icons/netflix.png
+icon: https://raw.githubusercontent.com/<user>/rulehub/main/stash/icons/media/netflix.png
 
 # jsDelivr CDN（国内加速）
-icon: https://cdn.jsdelivr.net/gh/<user>/rulehub@main/stash/icons/netflix.png
+icon: https://cdn.jsdelivr.net/gh/<user>/rulehub@main/stash/icons/media/netflix.png
 ```
 
 ## 📦 图标来源
