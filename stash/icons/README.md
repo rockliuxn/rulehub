@@ -6,7 +6,8 @@
 
 ```
 stash/icons/
-├── app/        # 社交/科技/生活/AI/加密货币应用（128 个）
+├── app/        # 社交/科技/生活/AI/加密货币应用（105 个）
+├── apple/      # Apple 全家桶（含 iCloud/Siri/TestFlight 等，23 个）
 ├── area/       # 地区/国旗图标（56 个）
 ├── game/       # 游戏平台与电竞（10 个）
 ├── landmark/   # 地标建筑图标（26 个）
@@ -19,7 +20,8 @@ stash/icons/
 
 | 目录 | 用途 | 示例 |
 |---|---|---|
-| `app/` | 社交、科技、生活类应用 | apple, google, discord, notion, copilot |
+| `app/` | 社交、科技、生活类应用 | google, discord, notion, copilot |
+| `apple/` | Apple 全家桶应用 | apple, apple-music, siri, find-my, testflight |
 | `area/` | 国家/地区旗帜与地图 | Hong_Kong, Taiwan, United_States |
 | `game/` | 游戏平台与电竞 | steam, xbox, playstation, nintendo |
 | `landmark/` | 世界地标建筑 | eiffel-tower, great-wall, big-ben |
