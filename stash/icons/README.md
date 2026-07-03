@@ -52,7 +52,13 @@ icon: https://cdn.jsdelivr.net/gh/<user>/rulehub@main/stash/icons/media/netflix.
 
 ## 📦 图标来源
 
+本仓库图标均收集自网络开源项目，感谢以下作者的辛勤付出：
+
 - [Koolson/Qure](https://github.com/Koolson/Qure) — Qure Color 图标集（299 个）
 - [shindgewongxj/WHATSINStash](https://github.com/shindgewongxj/WHATSINStash) — WHATSINStash 图标集（102 个）
 - [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) — 部分策略组图标
 - [HotKids/Rules](https://github.com/HotKids/Rules) — 部分流媒体图标
+
+## ⚖️ 免责声明
+
+本仓库收集的图标资源均来自互联网开源项目，仅供学习交流使用，版权归原作者所有。如有侵权，请联系删除。

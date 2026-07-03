@@ -100,3 +100,15 @@ payload:
 3. `IP-CIDR` / `IP-CIDR6` 统一追加 `no-resolve` 后缀
 
 > `custome.yaml` 例外：按原 config 的 target 分段保留结构注释，段内同样遵循上述排序。
+
+## 📦 规则来源
+
+本仓库规则集合收集自网络开源项目及个人整理，感谢以下项目的贡献：
+
+- [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) — 基础规则集参考
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) — 各服务分流规则参考
+- [HotKids/Rules](https://github.com/HotKids/Rules) — 流媒体规则参考
+
+## ⚖️ 免责声明
+
+本仓库规则集合收集自互联网开源项目及个人整理，仅供学习交流使用。如有侵权，请联系删除。
