@@ -6,13 +6,14 @@
 
 ```
 stash/icons/
-├── app/        # 社交/科技/生活/AI/加密货币应用（105 个）
-├── apple/      # Apple 全家桶（含 iCloud/Siri/TestFlight 等，23 个）
+├── app/        # 社交/科技/生活/AI/加密货币应用（64 个）
+├── apple/      # Apple 全家桶（含 Music/TV/iCloud/Siri 等，31 个）
 ├── area/       # 地区/国旗图标（56 个）
 ├── game/       # 游戏平台与电竞（10 个）
 ├── landmark/   # 地标建筑图标（26 个）
-├── media/      # 流媒体/音乐/视频/体育直播（103 个）
-├── tool/       # 代理功能性图标（78 个）
+├── media/      # 流媒体/音乐/视频/体育直播（98 个）
+├── misc/       # 抽象/装饰性图标（35 个）
+├── tool/       # 代理功能性图标（79 个）
 └── README.md
 ```
 
@@ -21,11 +22,12 @@ stash/icons/
 | 目录 | 用途 | 示例 |
 |---|---|---|
 | `app/` | 社交、科技、生活类应用 | google, discord, notion, copilot |
-| `apple/` | Apple 全家桶应用 | apple, apple-music, siri, find-my, testflight |
+| `apple/` | Apple 全家桶应用 | apple, apple-music, apple-tv, siri, find-my |
 | `area/` | 国家/地区旗帜与地图 | Hong_Kong, Taiwan, United_States |
 | `game/` | 游戏平台与电竞 | steam, xbox, playstation, nintendo |
 | `landmark/` | 世界地标建筑 | eiffel-tower, great-wall, big-ben |
 | `media/` | 流媒体、音乐、视频、体育 | netflix, youtube, spotify, twitch |
+| `misc/` | 抽象/装饰性图标（非真实应用） | cat, frog, star, heart, rocket, lock |
 | `tool/` | 代理策略组功能性图标 | proxies, direct, final, reject, area |
 
 ### 新增图标流程
