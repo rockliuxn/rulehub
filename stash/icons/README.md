@@ -1,16 +1,17 @@
 # Stash Icons
 
-存放 Stash 策略组与常用应用的图标资源，按功能用途分类。源自 [Koolson/Qure](https://github.com/Koolson/Qure) 图标集。
+存放 Stash 策略组与常用应用的图标资源，按功能用途分类。源自 [Koolson/Qure](https://github.com/Koolson/Qure) 与 [WHATSINStash](https://github.com/shindgewongxj/WHATSINStash) 图标集。
 
 ## 📂 目录结构
 
 ```
 stash/icons/
-├── app/       # 社交/科技/生活/AI/加密货币应用（103 个）
-├── area/      # 地区/国旗图标（56 个）
-├── game/      # 游戏平台与电竞（7 个）
-├── media/     # 流媒体/音乐/视频/体育直播（101 个）
-├── tool/      # 代理功能性图标（42 个）
+├── app/        # 社交/科技/生活/AI/加密货币应用（128 个）
+├── area/       # 地区/国旗图标（56 个）
+├── game/       # 游戏平台与电竞（10 个）
+├── landmark/   # 地标建筑图标（26 个）
+├── media/      # 流媒体/音乐/视频/体育直播（103 个）
+├── tool/       # 代理功能性图标（78 个）
 └── README.md
 ```
 
@@ -21,6 +22,7 @@ stash/icons/
 | `app/` | 社交、科技、生活类应用 | apple, google, discord, notion, copilot |
 | `area/` | 国家/地区旗帜与地图 | Hong_Kong, Taiwan, United_States |
 | `game/` | 游戏平台与电竞 | steam, xbox, playstation, nintendo |
+| `landmark/` | 世界地标建筑 | eiffel-tower, great-wall, big-ben |
 | `media/` | 流媒体、音乐、视频、体育 | netflix, youtube, spotify, twitch |
 | `tool/` | 代理策略组功能性图标 | proxies, direct, final, reject, area |
 
@@ -47,3 +49,10 @@ icon: https://raw.githubusercontent.com/<user>/rulehub/main/stash/icons/media/ne
 # jsDelivr CDN（国内加速）
 icon: https://cdn.jsdelivr.net/gh/<user>/rulehub@main/stash/icons/media/netflix.png
 ```
+
+## 📦 图标来源
+
+- [Koolson/Qure](https://github.com/Koolson/Qure) — Qure Color 图标集（299 个）
+- [shindgewongxj/WHATSINStash](https://github.com/shindgewongxj/WHATSINStash) — WHATSINStash 图标集（102 个）
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) — 部分策略组图标
+- [HotKids/Rules](https://github.com/HotKids/Rules) — 部分流媒体图标
