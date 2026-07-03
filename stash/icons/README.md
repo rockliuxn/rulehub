@@ -12,8 +12,8 @@ stash/icons/
 ├── game/       # 游戏平台与电竞（10 个）
 ├── landmark/   # 地标建筑图标（26 个）
 ├── media/      # 流媒体/音乐/视频/体育直播（98 个）
-├── misc/       # 抽象/装饰性图标（35 个）
-├── tool/       # 代理功能性图标（79 个）
+├── misc/       # 抽象/装饰性图标（17 个）
+├── tools/      # 代理功能性图标（97 个）
 └── README.md
 ```
 
@@ -27,8 +27,8 @@ stash/icons/
 | `game/` | 游戏平台与电竞 | steam, xbox, playstation, nintendo |
 | `landmark/` | 世界地标建筑 | eiffel-tower, great-wall, big-ben |
 | `media/` | 流媒体、音乐、视频、体育 | netflix, youtube, spotify, twitch |
-| `misc/` | 抽象/装饰性图标（非真实应用） | cat, frog, star, heart, rocket, lock |
-| `tool/` | 代理策略组功能性图标 | proxies, direct, final, reject, area |
+| `misc/` | 抽象/装饰性图标（动物/形状，非真实应用） | cat, frog, star, heart, rocket, panda |
+| `tools/` | 代理策略组与网络功能性图标 | proxies, direct, final, reject, filter, lock |
 
 ### 新增图标流程
 
