@@ -1,5 +1,5 @@
 # Name: AI
-# Total: 64
+# Total: 65
 payload:
   # OpenAI / ChatGPT — 主域与 CDN
   - DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -76,6 +76,7 @@ payload:
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,connect.facebook.net
+  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,static.cloudflareinsights.com
   - DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
   - DOMAIN-SUFFIX,segment.io

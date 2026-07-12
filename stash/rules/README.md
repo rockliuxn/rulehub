@@ -21,7 +21,7 @@
 - `tiktok.yaml` - TikTok 规则（28 条）
 
 ### 🤖 AI 服务
-- `ai.yaml` - AI 服务规则，包含 OpenAI、Claude、Gemini、Grok 等（64 条）
+- `ai.yaml` - AI 服务规则，包含 OpenAI、Claude、Gemini、Grok 等（65 条）
 
 ### 💬 通讯 / 社交
 - `telegram.yaml` - Telegram 规则（14 条）
